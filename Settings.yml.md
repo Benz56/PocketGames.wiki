@@ -5,13 +5,13 @@ All of the possible combinations and configuration methods have been used at lea
 ### General item configuration:
 _Guide on how to configure items in general. If an item has a unique option it will be shown in that section_  
 * **Name:** Set the name of the item. Supports colors and formatting.  
-* **Lore:** Set the lore of an item. Support unlimited lines, color codes, and formatting. ([ ] = no lore)  
+* **Lore:** Supports unlimited lines, color codes, and formatting. ( [ ] = no lore )  
 * **Glow:** Enable/disable (true/false) enchant glow on any item.  
 * **Item:** Set the material/item. Supported material values: '_35_', '_WOOL_', '_35:11_', '_WOOL:11_'.  
   * Material names: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html  
 * **Amount:** Set the amount of the item shown.
 * **Slot:** Set the slot in which the item should appear.
-* **Slots:** Set all of the slots in which the specific item should appear. _Mainly borders have this option._  
+* **Slots:** Set the slots in which the specific item should appear. _Mainly borders have this option._  
 * **ItemFlag:** Set the item flag of the item.  
   * ItemFlags: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html  
 &nbsp;
