@@ -1,6 +1,7 @@
 The settings.yml file contains all of the gui configurable options.  
 This page explains what all of the different options changes and supports.  
-All of the possible combinations and configuration methods have been used at least once in the default settings.yml file. Use that as a reference at any given time.
+All of the possible combinations and configuration methods have been used at least once in the default settings.yml file. Use that as a reference at any given time.  
+&nbsp;
 
 ### General item configuration:
 _Guide on how to configure items in general. If an item has a unique option it will be shown in that section_  
