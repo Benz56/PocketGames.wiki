@@ -11,4 +11,4 @@ _All configuration files besides settings.yml is somewhat self-explanatory_
 * [Installation](https://github.com/Benz56/PocketGames/wiki/Installation)
 
 ## Commands and Permissions
-* [Commands](https://github.com/Benz56/PocketGames/wiki/Commands)
+* [Commands & Permissions](https://github.com/Benz56/PocketGames/wiki/Commands&Permissions)
