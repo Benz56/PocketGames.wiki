@@ -1,0 +1,1 @@
+Config.yml does not contain any major configuration options and should be self-explanatory.
