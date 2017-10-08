@@ -5,7 +5,7 @@ All of the possible combinations and configuration methods have been used at lea
 ### General item configuration:
 _Guide on how to configure items in general. If an item has a unique option it will be shown in that section_  
 * **Name:** Set the name of the item. Supports colors and formatting.  
-* **Lore:** Set the lore of an item. Supports unlimited lines of lore, color codes, and formatting. ( [ ] = no lore )  
+* **Lore:** Set the lore of an item. Support unlimited lines, color codes, and formatting. ([ ] = no lore)  
 * **Glow:** Enable/disable (true/false) enchant glow on any item.  
 * **Item:** Set the material/item. Supported material values: '_35_', '_WOOL_', '_35:11_', '_WOOL:11_'.  
   * Material names: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html  
@@ -47,9 +47,9 @@ _Uses general item configuration._
 * **Enabled:** Option to enable or completely disable the countdown.  
 * **Numbers:** Set the appearance of the numbers 3, 2, and 1.  
 * **Underline:**  
-  * **Enabled:** Enable/Disable (true/false) the underline. If disabled the numbers will move one row down.  
+  * **Enabled:** Enable/Disable the underline. If disabled the numbers will move one row down.  
 * **Filler:**  
-  * **Enabled:** Enable/Disable (true/false) the filler item. _Fills the remaining space with the configured item._  
+  * **Enabled:** Enable/Disable the filler item. _Fills the remaining space with the configured item._  
 &nbsp;
 
 ### Game over settings:
