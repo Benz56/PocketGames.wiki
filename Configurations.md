@@ -1,6 +1,6 @@
 Choose a configuration:
-* [Config.yml](https://github.com/Benz56/PocketGames/wiki/Configurations/config)
-* [Settings.yml](https://github.com/Benz56/PocketGames/wiki/Configurations/settings)
-* [Rewards.yml](https://github.com/Benz56/PocketGames/wiki/Configurations/rewards)
-* [Messages.yml](https://github.com/Benz56/PocketGames/wiki/Configurations/messages)
-* [Highscores.yml](https://github.com/Benz56/PocketGames/wiki/Configurations/highscores)
+* [Config.yml](https://github.com/Benz56/PocketGames/wiki/config)
+* [Settings.yml](https://github.com/Benz56/PocketGames/wiki/settings)
+* [Rewards.yml](https://github.com/Benz56/PocketGames/wiki/rewards)
+* [Messages.yml](https://github.com/Benz56/PocketGames/wiki/messages)
+* [Highscores.yml](https://github.com/Benz56/PocketGames/wiki/highscores)
