@@ -5,8 +5,6 @@ Consequently, it is only logical that there are a reasonable amount of commands 
 ### Commands:
 All commands have hover and click events in-game. (`/pg help`)  
 `pocketgames.commands` permission is needed to use any of the following commands!  
-`pocketgames.commands.sudo` is needed to use any of the optional [player] arguments,  
-using the [player] argument will execute the command for the designated player.  
 
 `<>` = required, `[]` = optional.  
 
@@ -21,10 +19,11 @@ using the [player] argument will execute the command for the designated player.
 | `/pg reload` | `pocketgames.commands.reload` | Reload all configuration files. | Player &<br>Console |
 | `/pg list` | `pocketgames.commands.list` | View a list of all available games. Click on any title to play the game, *permission still required*. Disabled games are not shown unless you have `pocketgames.bypass.enabled`. | Player &<br>Console |
 <br>
-
+ 
 ### Non-commands related Permissions:
 | Permission | Usage |
 | :---: | :---: |
+| `pocketgames.sudo` | Permission to use any of the optional [player] arguments. Using the [player] argument will execute the command for the designated player. |
 | `pocketgames.restart` | Permission to use the hotbar restart item. You can only restart games you have permission to play. If the game was started for you through the console and you do not have the games permission, you will not be able to restart. |
 | `pocketgames.bypass.enabled` | Permission to bypass the enabled settings configured in settings.yml. Disabled games will be playable and shown in the selector and `/pg list` command. _This does not bypass game permissions, which are still required!_ |
 | `pocketgames.bypass.world` | Permission to bypass disabled worlds configured in config.yml. You will be able to open the selector, play games, and view high scores in blacklisted worlds. _This does not bypass game permissions, which are still required!_ |
