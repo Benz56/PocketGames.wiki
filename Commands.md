@@ -14,7 +14,7 @@ using the [player] argument will execute the command for the designated player.
 | :---: | :---: | :---: | :---: |
 | `/pocketgames`, `/pocket`<br>`pocketg`, `pgames`, `pg`| `pocketgames.commands.help` | Displays the pocketgames help page. | Player &<br>Console |
 | `/pg help` | `pocketgames.commands.help` | Displays the pocketgames help page. | Player & <br>Console |
-| `/pg selector [player]` | `pocketgames.commands.selector` | Opens the game selector. | Player &<br>Console |
+| `/pg selector [player]` | `pocketgames.commands.<br>selector` | Opens the game selector. | Player &<br>Console |
 | `/pg play <game> [player]` | `pocketgames.game._gameID_` | Starts the specified game.<br>Scroll down for all gameID's.<br><br>_Implementation:_<br>/pg play GapJump<br>/pg play GapJump Benz56<br>/pg play gaP jUmP | Player &<br>Limited Console |
 | `/pg highscore <game> [player]` | `pocketgames.game._gameID_` | View the highscore for the specified game. This command utilizes the same implementation as the play command. | Player &<br>Limited Console |
 | `/pg reset <file>` | `pocketgames.commands.reset` | Reset any configuration file to default. Hover over the command in-game to view file names.<br><br>_Implementation:<br>_/pg reset settings<br>/pg reset settings.yml | Player &<br>Console |
