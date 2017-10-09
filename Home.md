@@ -6,7 +6,7 @@ Furthermore, this Wiki contains a guide on how to setup the different permission
 &nbsp;
 
 ## Settings and Installation
-_All configuration files besides settings.yml should be understandable from the header and is somewhat self-explanatory_
+_All configuration files besides settings.yml should be understandable from their header and is somewhat self-explanatory_
 * [Settings.yml](https://github.com/Benz56/PocketGames/wiki/Settings.yml)
 * [Installation](https://github.com/Benz56/PocketGames/wiki/Installation)
 
