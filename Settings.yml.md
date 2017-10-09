@@ -3,7 +3,7 @@ This page explains what all of the different options changes and supports.
 All of the possible configuration methods have been used at least once in the default settings.yml file. Use that as a reference at any given time.  
 &nbsp;
 
-### General item configuration:
+### General Item Configuration:
 _Guide on how to configure items in general. Some configuration sections have unique options like **showticks**, **filler**, and **placeholders**. Those options will be explained in the proper sections_.
 * **Name:** Set the name of the item. Supports colors and formatting.  
 * **Lore:** Supports unlimited lines, color codes, and formatting. ( [ ] = no lore )  
@@ -25,7 +25,7 @@ _Uses general item configuration._
 * **Info:** Selector info item. See _General item configuration._  
 &nbsp;
 
-### Game item settings:
+### Game Item Settings:
 _Each game item is configured using general item configuration + a few extra options._  
 * **Enabled:** Enable/Disable (true/false) the game. Hides the game from the selector & /pg list.  
   * This is bypassed with either _OP_ or the _pocketgames.bypass.enabled_ permission.  
@@ -38,12 +38,12 @@ _This item will show whenever a player clicks an item which function they do not
 * **ShowTicks:** Set a number of ticks the item will be shown for (20 ticks = 1 second).  
 &nbsp;
 
-### Hotbar settings:
+### Hotbar Settings:
 _Uses general item configuration._  
 * **SoundToggle:** It is possible to configure both states (on/off) of the sound item.  
 &nbsp;
 
-### Countdown settings:
+### Countdown Settings:
 _Uses general item configuration._  
 * **Enabled:** Option to enable or completely disable the countdown.  
 * **Numbers:** Set the appearance of the numbers 3, 2, and 1.  
@@ -53,7 +53,7 @@ _Uses general item configuration._
   * **Enabled:** Enable/Disable the filler item. _Fills the remaining space with the configured item._  
 &nbsp;
 
-### Game over settings:
+### Game Over Settings:
 _Uses general item configuration._  
 * **border:** Configure the border of the game over gui.  
 * **Result:**  
@@ -62,6 +62,6 @@ _Uses general item configuration._
 _%time%_ and _%points%_ are valid placeholders in the lores.  
 &nbsp;
 
-### Highscore settings:
+### Highscore Settings:
 _Uses general item configuration._  
 * **border:** Configure the border of the high score gui.  
