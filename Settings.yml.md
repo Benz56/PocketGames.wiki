@@ -4,7 +4,7 @@ All of the possible combinations and configuration methods have been used at lea
 &nbsp;
 
 ### General item configuration:
-_Guide on how to configure items in general. If an item has a unique option it will be shown in that section_  
+_Guide on how to configure items in general. Some configuration sections have unique options like **showticks**, **filler**, and **placeholders**. Those options will be explained in the proper sections_.
 * **Name:** Set the name of the item. Supports colors and formatting.  
 * **Lore:** Supports unlimited lines, color codes, and formatting. ( [ ] = no lore )  
 * **Glow:** Enable/disable (true/false) enchant glow on any item.  
