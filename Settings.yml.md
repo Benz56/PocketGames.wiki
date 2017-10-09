@@ -13,7 +13,7 @@ _Guide on how to configure items in general. Some configuration sections have un
 * **Amount:** Set the amount of the item shown.
 * **Slot:** Set the slot in which the item should appear.
 * **Slots:** Set the slots in which the specific item should appear. _Mainly borders have this option._  
-* **ItemFlag:** Set the item flag of the item.  
+* **ItemFlag:** Set the item flag of the item. _(Do not add ItemFlags to items that do not need them)_  
   * ItemFlags: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html  
 &nbsp;
 
