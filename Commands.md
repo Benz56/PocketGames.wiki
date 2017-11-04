@@ -31,7 +31,7 @@ All commands have hover and click events in-game. (`/pg help`)
 
 ### Game ID's:
 _All game ID's are **lower case**!_  
-`diamondcollect`, `applecatch`, `flappybird`, `matchit`, `dinorun`, `2048`, `super2048`, `simonSays`, `gapjump`, `whacamole`
+`diamondcollect`, `applecatch`, `flappybird`, `matchit`, `dinorun`, `2048`, `super2048`, `simonSays`, `gapjump`, `whacamole`, `droptower`
 <br>
 <br>
 
