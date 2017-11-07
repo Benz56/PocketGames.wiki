@@ -11,10 +11,11 @@ All commands have hover and click events in-game. (`/pg help`)
 | Command | Permission | Description | Type |
 | :---: | :---: | :---: | :---: |
 | `/pocketgames`, `/pocket`<br>`pocketg`, `pgames`, `pg`| `pocketgames.commands.help` | Displays the pocketgames help page. | Player &<br>Console |
-| `/pg help` | `pocketgames.commands.help` | Displays the pocketgames help page. | Player & <br>Console |
+| `/pg help` | `pocketgames.commands.help` | Displays the pocketgames help page. | Player &<br>Console |
 | `/pg menu [player]` | `pocketgames.commands.menu` | Opens the game menu. | Player &<br>Console |
 | `/pg play <game> [player]` | `pocketgames.game._gameID_` | Starts the specified game.<br>Scroll down for all gameID's.<br><br>_Implementation:_<br>/pg play GapJump<br>/pg play GapJump Benz56<br>/pg play gaP jUmP | Player &<br>Limited Console |
 | `/pg highscore <game> [player]` | `pocketgames.game._gameID_` | View the highscore for the specified game. This command utilizes the same implementation as the play command. | Player &<br>Limited Console |
+| `/pg check <player>` | `pocketgames.commands.check` | Check if a player is playing a Pocket Game and if so, which game. | Player &<br>Console |
 | `/pg reset <file>` | `pocketgames.commands.reset` | Reset any configuration file to default. Hover over the command in-game to view file names.<br><br>_Implementation:<br>_/pg reset settings<br>/pg reset settings.yml | Player &<br>Console |
 | `/pg reload` | `pocketgames.commands.reload` | Reload all configuration files. | Player &<br>Console |
 | `/pg list` | `pocketgames.commands.list` | View a list of all available games. Click on any title to play the game, *permission still required*. Disabled games are not shown unless you have `pocketgames.bypass.enabled`. | Player &<br>Console |
