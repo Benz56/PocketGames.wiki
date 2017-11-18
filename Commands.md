@@ -16,7 +16,8 @@ All commands have hover and click events in-game. (`/pg help`)
 | `/pg play <game> [player]` | `pocketgames.game._gameID_` | Starts the specified game.<br>Scroll down for all gameID's.<br><br>_Implementation:_<br>/pg play GapJump<br>/pg play GapJump Benz56<br>/pg play gaP jUmP | Player &<br>Limited Console |
 | `/pg highscore <game> [player]` | `pocketgames.game._gameID_` | View the highscore for the specified game. This command utilizes the same implementation as the play command. | Player &<br>Limited Console |
 | `/pg check <player>` | `pocketgames.commands.check` | Check if a player is playing a Pocket Game and if so, which game. | Player &<br>Console |
-| `/pg reset <file>` | `pocketgames.commands.reset` | Reset any configuration file to default. Hover over the command in-game to view file names.<br><br>_Implementation:<br>_/pg reset settings<br>/pg reset settings.yml | Player &<br>Console |
+| `/pg reset file <file> [section]` | `pocketgames.commands.reset` | Reset any configuration file to default or reset a section. The section parameter is only supported for `highscores.yml`.<br><br>_Implementation:<br>_/pg reset file settings<br>/pg reset file settings.yml<br>/pg reset file highscores.yml 2048 | Player &<br>Console |
+| `/pg reset database [table]` | `pocketgames.commands.reset` | Reset the whole database or just one of the tables.<br><br>_Implementation:<br>_/pg reset database<br>/pg reset database 2048 | Player &<br>Console |
 | `/pg reload` | `pocketgames.commands.reload` | Reload all configuration files. | Player &<br>Console |
 | `/pg list` | `pocketgames.commands.list` | View a list of all available games. Click on any title to play the game, *permission still required*. Disabled games are not shown unless you have `pocketgames.bypass.enabled`. | Player &<br>Console |
 <br>
