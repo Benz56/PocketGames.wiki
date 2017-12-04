@@ -42,7 +42,7 @@ _This item will show whenever a player clicks an item which function they do not
 _Uses general item configuration._  
 * **SoundToggle:** It is possible to configure both states (on/off) of the sound item.  
 * **CustomMenu:** If true the Main Menu button will execute a command instead of opening the Main Menu.
-* **Command:** Will execute this command if the prior is set to true. _Make sure the command does not open an inventory that saves the inventory._  
+* **Command:** Will execute this command if the prior is set to true. Valid placeholder: %player%. _Make sure the command does not open an inventory that saves the inventory._  
 &nbsp;
 
 ### Countdown Settings:
