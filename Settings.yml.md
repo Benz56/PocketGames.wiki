@@ -41,6 +41,8 @@ _This item will show whenever a player clicks an item which function they do not
 ### Hotbar Settings:
 _Uses general item configuration._  
 * **SoundToggle:** It is possible to configure both states (on/off) of the sound item.  
+* **CustomMenu:** If true the Main Menu button will execute a command instead of opening the Main Menu.
+* **Command:** Will execute this command if the prior is set to true. _Make sure the command does not open an inventory that saves the inventory._  
 &nbsp;
 
 ### Countdown Settings:
@@ -65,3 +67,7 @@ _%time%_ and _%points%_ are valid placeholders in the lores.
 ### Highscore Settings:
 _Uses general item configuration._  
 * **border:** Configure the border of the high score gui.  
+* **top:** Configure the name and lore of the top five heads. Placeholders:
+  * **%position%:** Can be used in default name and default lore.
+  * **%player%:** Can be used in 1, 2, 3, 4, and 5 names and lore.
+  * **%score%:** Can be used in 1, 2, 3, 4, and 5 names and lore.
