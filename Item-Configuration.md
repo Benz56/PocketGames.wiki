@@ -17,11 +17,11 @@ Only one setting is required to create a valid item. Pick one of the below: (_Ca
 ## Optional settings:  
 All of the settings below affect the item visually.  
 
-| Setting | Type | Default | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Example&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description |
+| Setting | Type | Default | Example | Description |
 | :---: | :---: | :---: | :---: | :---: |
-| name: | String | none | '&aGrass' | Set the name of the item/head. Supports placeholders from PlaceholderAPI. _%player_name% is supported without PlaceholderAPI._ |
-| lore: | List | none | lore:<br>&nbsp;&nbsp;- '&aHi'<br>&nbsp;&nbsp;- '&e%player_name%' | Set the lore of the item/head. Supports placeholders from PlaceholderAPI. _%player_name% is supported without PlaceholderAPI._ |
-| glow: | Boolean | false | true | Add enchantment glow to any item. |
+| name: | String | none | `name: &aGrass` | Set the name of the item/head. |
+| lore: | List | none | lore:<br>- '&aHi'<br>- '&ethere! :)' | Set the lore of the item/head. |
+| glow: | Boolean | false | `glow: true` | Add enchantment glow to any item. |
 | itemFlags: | List | none | - HIDE_ATTRIBUTES | Add itemFlags to your items to hide things like how much damage a sword deals or how much protection a piece of armor provides. |  
 <br>
 
