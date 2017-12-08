@@ -7,7 +7,7 @@ Furthermore, this Wiki contains a guide on how to setup the different permission
 
 ## Settings and Installation
 _All configuration files besides settings.yml should be understandable from their header and is somewhat self-explanatory._
-* [Settings.yml](https://github.com/Benz56/PocketGames/wiki/Settings.yml)
+* [ItemConfiguration](https://github.com/Benz56/PocketGames/wiki/Item-Configuration)
 * [Installation](https://github.com/Benz56/PocketGames/wiki/Installation)
 
 ## Commands and Permissions
