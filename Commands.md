@@ -43,4 +43,6 @@ _All game ID's are **lower case**!_
 - pocketgames.commands.help
 
 And some games. If all games then give this permission node:
-- pocketgames.game.*
+- pocketgames.game.*  
+  _If you are using GroupManager and the above permission does not work then use:_
+- pocketgames.game
