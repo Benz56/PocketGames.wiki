@@ -29,6 +29,7 @@ All commands have hover and click events in-game. (`/pg help`)
 | `pocketgames.restart` | Permission to use the hotbar restart item. You can only restart games you have permission to play. If the game was started for you through the console and you do not have the games permission, you will not be able to restart. |
 | `pocketgames.bypass.enabled` | Permission to bypass the enabled settings configured in settings.yml. Disabled games will be playable and shown in the selector and `/pg list` command. _This does not bypass game permissions, which are still required!_ |
 | `pocketgames.bypass.world` | Permission to bypass disabled worlds configured in config.yml. You will be able to open the selector, play games, and view high scores in blacklisted worlds. _This does not bypass game permissions, which are still required!_  Blacklisted worlds are also bypassed by console commands and sudo commands _only if the player executing the command has this permission_. |
+| `pocketgames.spectate` | Permission to use the spectator mode. |
 <br>
 
 ### Game ID's:
