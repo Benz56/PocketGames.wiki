@@ -15,6 +15,7 @@ All commands have hover and click events in-game. (`/pg help`)
 | `/pg menu [player]` | `pocketgames.commands.menu` | Opens the game menu. | Player &<br>Console |
 | `/pg play <game> [player]` | `pocketgames.game._gameID_` | Starts the specified game.<br>Scroll down for all gameID's.<br><br>_Implementation:_<br>/pg play GapJump<br>/pg play GapJump Benz56<br>/pg play gaP jUmP | Player &<br>Limited Console |
 | `/pg highscore <game> [player]` | `pocketgames.game._gameID_` | View the highscore for the specified game. This command utilizes the same implementation as the play command. | Player &<br>Limited Console |
+| `/pg duel <a/d/player> [game]` | `pocketgames.commands.duel` | Accept/Deny a challenge, or duel another player. | Player |
 | `/pg check <player>` | `pocketgames.commands.check` | Check if a player is playing a Pocket Game and if so, which game. | Player &<br>Console |
 | `/pg reset file <file> [section]` | `pocketgames.commands.reset` | Reset any configuration file to default or reset a section. The section parameter is only supported for `highscores.yml`.<br><br>_Implementation:<br>_/pg reset file settings<br>/pg reset file settings.yml<br>/pg reset file highscores.yml 2048 | Player &<br>Console |
 | `/pg reset database [table]` | `pocketgames.commands.reset` | Reset the whole database or just one of the tables.<br><br>_Implementation:<br>_/pg reset database<br>/pg reset database 2048 | Player &<br>Console |
@@ -30,11 +31,17 @@ All commands have hover and click events in-game. (`/pg help`)
 | `pocketgames.bypass.enabled` | Permission to bypass the enabled settings configured in settings.yml. Disabled games will be playable and shown in the selector and `/pg list` command. _This does not bypass game permissions, which are still required!_ |
 | `pocketgames.bypass.world` | Permission to bypass disabled worlds configured in config.yml. You will be able to open the selector, play games, and view high scores in blacklisted worlds. _This does not bypass game permissions, which are still required!_  Blacklisted worlds are also bypassed by console commands and sudo commands _only if the player executing the command has this permission_. |
 | `pocketgames.spectate` | Permission to use the spectator mode. |
+| `pocketgames.multiplayer` | Permission to open the Multiplayer GUI. |
 <br>
 
 ### Game ID's:
 _All game ID's are **lower case**!_  
-`diamondcollect`, `applecatch`, `flappybird`, `matchit`, `dinorun`, `2048`, `super2048`, `simonSays`, `gapjump`, `whacamole`, `droptower`, `nameit`, `thequiz`, `basket`, `overunder`, `fallingblocks`, `cavein`, `cookieclicker`, `snake`, `speedclicker`, `blockcrush`, `donttap`, `tetris`, `flow`
+
+_Single Player_:  
+`diamondcollect`, `applecatch`, `flappybird`, `matchit`, `dinorun`, `2048`, `super2048`, `simonSays`, `gapjump`, `whacamole`, `droptower`, `nameit`, `thequiz`, `basket`, `overunder`, `fallingblocks`, `cavein`, `cookieclicker`, `snake`, `speedclicker`, `blockcrush`, `donttap`, `tetris`, `flow`  
+
+_Multiplayer_:  
+`connect4`, `dustflip`, `flappybird`, `rockpaperscissors`, `snake`, `tictactoe`
 <br>
 <br>
 
@@ -45,5 +52,6 @@ _All game ID's are **lower case**!_
 
 And some games. If all games then give this permission node:
 - pocketgames.game.*  
+- pocketgames.multiplayergame.*  
   _If you are using GroupManager and the above permission does not work then use:_
 - pocketgames.game
