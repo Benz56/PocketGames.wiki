@@ -13,6 +13,8 @@ All commands have hover and click events in-game. (`/pg help`)
 | `/pocketgames`, `/pocket`<br>`pocketg`, `pgames`, `pg`| `pocketgames.commands.help` | Displays the pocketgames help page. | Player &<br>Console |
 | `/pg help` | `pocketgames.commands.help` | Displays the pocketgames help page. | Player &<br>Console |
 | `/pg menu [player]` | `pocketgames.commands.menu` | Opens the game menu. | Player &<br>Console |
+| `/pg multiplayer [player]` | `pocketgames.commands.multiplayer` | Opens the multiplayer game menu. | Player &<br>Console |
+| `/pg spectate [player]` | `pocketgames.spectate` | Opens the spectate menu. | Player &<br>Console |
 | `/pg play <game> [player]` | `pocketgames.game._gameID_` | Starts the specified game.<br>Scroll down for all gameID's.<br><br>_Implementation:_<br>/pg play GapJump<br>/pg play GapJump Benz56<br>/pg play gaP jUmP | Player &<br>Limited Console |
 | `/pg highscore <game> [player]` | `pocketgames.game._gameID_` | View the highscore for the specified game. This command utilizes the same implementation as the play command. | Player &<br>Limited Console |
 | `/pg duel <a/d/player> [game]` | `pocketgames.commands.duel` | Accept/Deny a challenge, or duel another player. | Player |
@@ -53,5 +55,7 @@ _Multiplayer_:
 And some games. If all games then give this permission node:
 - pocketgames.game.*  
 - pocketgames.multiplayergame.*  
-  _If you are using GroupManager and the above permission does not work then use:_
+
+  _If you are using another permissions plugin than PEX e.g. GroupManager and the above permissions does not work then use:_
 - pocketgames.game
+- pocketgames.multiplayergame
