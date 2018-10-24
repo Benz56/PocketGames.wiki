@@ -1,15 +1,19 @@
+**Snapchat performs all time- and performance requiring task asynchronously**  
+
 ## How it works:
-*Snapchat primarily performs tasks asynchronously.*
 * **Sending the snap**  
-Snapchat saves a part of the world including attributes of the current environment and player states to either a local SQLite file or a MySQL server.
+Snapchat saves a part of the world including attributes of the current environment and player states to either a local SQLite file or a MySQL server.  
 
 * **Opening the snap**  
-The saved data is retrieved and then pasted to a "grid cell" in the appropriate Snapchat world based on the environment the snap was created. This cell is then removed once the snap has been viewed or unloaded.
+The saved data is retrieved and then pasted to a "grid cell" in the appropriate Snapchat world based on the environment the snap was created. This cell is then removed once the snap has been viewed or unloaded.  
+<br>
 
 ## Loading statistics (rough)
 *All of the below is performed asynchronously and with a range setting of 100 blocks.*  
 
-Depending on your server specifications you can expect something in between these statistics. Most likely closer to that of the stats of my local pc.  
+Depending on your server specifications you can expect something in between these statistics.  
+Most likely closer to that of the stats of my local pc.  
+<br>
 
 * **Locally on my PC**  
 
