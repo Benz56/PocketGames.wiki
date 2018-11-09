@@ -34,6 +34,7 @@ All commands have hover and click events in-game. (`/pg help`)
 | `pocketgames.bypass.world` | Permission to bypass disabled worlds configured in config.yml. You will be able to open the selector, play games, and view high scores in blacklisted worlds. _This does not bypass game permissions, which are still required!_  Blacklisted worlds are also bypassed by console commands and sudo commands _only if the player executing the command has this permission_. |
 | `pocketgames.spectate` | Permission to use the spectator mode. |
 | `pocketgames.multiplayer` | Permission to open the Multiplayer GUI. |
+| `pocketgames.update` | Permission to receive the update message when a new version is available. |
 <br>
 
 ### Game ID's:
