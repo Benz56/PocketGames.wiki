@@ -44,7 +44,7 @@ _Single Player_:
 `diamondcollect`, `applecatch`, `flappybird`, `matchit`, `dinorun`, `2048`, `super2048`, `simonSays`, `gapjump`, `whacamole`, `droptower`, `nameit`, `thequiz`, `basket`, `overunder`, `fallingblocks`, `cavein`, `cookieclicker`, `snake`, `speedclicker`, `blockcrush`, `donttap`, `tetris`, `flow`  
 
 _Multiplayer_:  
-`connect4`, `dustflip`, `flappybird`, `rockpaperscissors`, `snake`, `tictactoe`
+`connect4`, `dustflip`, `flappybird`, `rockpaperscissors`, `snake`, `tictactoe`, `gomoku`
 <br>
 <br>
 
