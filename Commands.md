@@ -19,11 +19,15 @@ All commands have hover and click events in-game. (`/pg help`)
 | `/pg highscore <game> [player]` | `pocketgames.game._gameID_` | View the highscore for the specified game. This command utilizes the same implementation as the play command. | Player &<br>Limited Console |
 | `/pg duel <a/d/player> [game]` | `pocketgames.commands.duel` | Accept/Deny a challenge, or duel another player. | Player |
 | `/pg check <player>` | `pocketgames.commands.check` | Check if a player is playing a Pocket Game and if so, which game. | Player &<br>Console |
-| `/pg reset file <file> [section]` | `pocketgames.commands.reset` | Reset any configuration file to default or reset a section. The section parameter is only supported for `highscores.yml`.<br><br>_Implementation:<br>_/pg reset file settings<br>/pg reset file settings.yml<br>/pg reset file highscores.yml 2048 | Player &<br>Console |
-| `/pg reset database [table]` | `pocketgames.commands.reset` | Reset the whole database or just one of the tables.<br><br>_Implementation:<br>_/pg reset database<br>/pg reset database 2048 | Player &<br>Console |
-| `/pg reload` | `pocketgames.commands.reload` | Reload all configuration files. | Player &<br>Console |
 | `/pg list` | `pocketgames.commands.list` | View a list of all available games. Click on any title to play the game, *permission still required*. Disabled games are not shown unless you have `pocketgames.bypass.enabled`. | Player &<br>Console |
 <br>
+
+| Command | Permission | Description | Type |
+| :---: | :---: | :---: | :---: |
+| `/pocketgamesadmin`, `/pocketa`<br>`pocketga`, `pgamesa`, `pga`| `pocketgames.admin` | Displays the pocketgames admin help page. | Player &<br>Console |
+| `/pga reset file <file> [section]` | `pocketgames.admin` | Reset any configuration file to default or reset a section. The section parameter is only supported for `highscores.yml`.<br><br>_Implementation:<br>_/pga reset file settings<br>/pga reset file settings.yml<br>/pga reset file highscores.yml 2048 | Player &<br>Console |
+| `/pga reset database [table]` | `pocketgames.admin` | Reset the whole database or just one of the tables.<br><br>_Implementation:<br>_/pga reset database<br>/pga reset database 2048 | Player &<br>Console |
+| `/pga reload` | `pocketgames.admin` | Reload all configuration files. | Player &<br>Console |
  
 ### Non-commands related Permissions:
 | Permission | Usage |
