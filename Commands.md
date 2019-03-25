@@ -45,7 +45,7 @@ All commands have hover and click events in-game. (`/pg help`)
 _All game ID's are **lower case**!_  
 
 _Single Player_:  
-`diamondcollect`, `applecatch`, `flappybird`, `matchit`, `dinorun`, `2048`, `super2048`, `simonSays`, `gapjump`, `whacamole`, `droptower`, `nameit`, `thequiz`, `basket`, `overunder`, `fallingblocks`, `cavein`, `cookieclicker`, `snake`, `speedclicker`, `blockcrush`, `donttap`, `tetris`, `flow`  
+`diamondcollect`, `applecatch`, `flappybird`, `matchit`, `dinorun`, `2048`, `super2048`, `simonSays`, `gapjump`, `whacamole`, `droptower`, `nameit`, `thequiz`, `basket`, `overunder`, `fallingblocks`, `cavein`, `cookieclicker`, `snake`, `speedclicker`, `blockcrush`, `donttap`, `tetris`, `flow`, `minesweeper`  
 
 _Multiplayer_:  
 `connect4`, `dustflip`, `flappybird`, `rockpaperscissors`, `snake`, `tictactoe`, `gomoku`
