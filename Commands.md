@@ -61,6 +61,6 @@ And some games. If all games then give this permission node:
 - pocketgames.game.*  
 - pocketgames.multiplayergame.*  
 
-  _If you are using another permissions plugin than PEX e.g. GroupManager and the above permissions does not work then use:_
+  _If you are using another permissions plugin than PEX e.g. GroupManager and the above permissions do not work then use:_
 - pocketgames.game
 - pocketgames.multiplayergame
