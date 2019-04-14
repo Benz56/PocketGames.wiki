@@ -56,6 +56,8 @@ _Multiplayer_:
 - pocketgames.commands
 - pocketgames.commands.menu
 - pocketgames.commands.help
+- pocketgames.multiplayer
+- pocketgames.spectate
 
 And some games. If all games then give this permission node:
 - pocketgames.game.*  
