@@ -10,7 +10,7 @@ All commands have hover and click events in-game. (`/pg help`)
 
 | Command | Permission | Description | Type |
 | :---: | :---: | :---: | :---: |
-| `/pocketgames`, `/pocket`<br>`pocketg`, `pgames`, `pg`| `pocketgames.commands.help` | Displays the pocketgames help page. | Player &<br>Console |
+| `/pocketgames`, `/pocket`<br>`pocketg`, `pgames`, `pg`| `pocketgames.commands.menu` | Opens the game menu. | Player |
 | `/pg help` | `pocketgames.commands.help` | Displays the pocketgames help page. | Player &<br>Console |
 | `/pg menu [player]` | `pocketgames.commands.menu` | Opens the game menu. | Player &<br>Console |
 | `/pg multiplayer [player]` | `pocketgames.commands.multiplayer` | Opens the multiplayer<br>game menu. | Player &<br>Console |
