@@ -27,6 +27,7 @@ All commands have hover and click events in-game. (`/pg help`)
 | `/pocketgamesadmin`, `/pocketa`<br>`pocketga`, `pgamesa`, `pga`| `pocketgames.admin` | Displays the pocketgames admin help page. | Player &<br>Console |
 | `/pga reset file <file> [section]` | `pocketgames.admin` | Reset any configuration file to default or reset a section. The section parameter is only supported for `highscores.yml`.<br><br>_Implementation:<br>_/pga reset file settings<br>/pga reset file settings.yml<br>/pga reset file highscores.yml 2048 | Player &<br>Console |
 | `/pga reset database [table]` | `pocketgames.admin` | Reset the whole database or just one of the tables.<br><br>_Implementation:<br>_/pga reset database<br>/pga reset database 2048 | Player &<br>Console |
+| `/pga info` | `pocketgames.admin` | Displays version info and offers quick links for new versions and support. | Player &<br>Console |
 | `/pga reload` | `pocketgames.admin` | Reload all configuration files. | Player &<br>Console |
  
 ### Non-commands related Permissions:
