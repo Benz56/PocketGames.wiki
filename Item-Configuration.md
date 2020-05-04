@@ -22,7 +22,8 @@ All of the settings below affect the item visually.
 | name: | String | none | `name: &aGrass` | Set the name of the item/head. |
 | lore: | List | none | lore:<br>- '&aHi'<br>- '&ethere! :)' | Set the lore of the item/head. |
 | glow: | Boolean | false | `glow: true` | Add enchantment glow to any item. |
-| itemFlags: | List | none | - HIDE_ATTRIBUTES | Add itemFlags to your items to hide things like how much damage a sword deals or how much protection a piece of armor provides. |  
+| itemFlags: | List | none | - HIDE_ATTRIBUTES | Add itemFlags to your items to hide things like how much damage a sword deals or how much protection a piece of armor provides. |
+| customModelData: | Integer | none | - 1234567 | Set the CustomModelData for the item. This works in 1.14 and up. |  
 <br>
 
 # Other configuration settings below:
